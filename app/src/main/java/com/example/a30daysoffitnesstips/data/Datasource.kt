@@ -1,0 +1,72 @@
+package com.example.a30daysoffitnesstips.data
+
+import com.example.a30daysoffitnesstips.R
+import com.example.a30daysoffitnesstips.model.Exercise
+
+class Datasource() {
+    fun loadExercises(): List<Exercise> {
+        return listOf<Exercise>(
+            Exercise(nameRes = R.string.lunge_name, descriptionRes = R.string.lunge_description,
+                imageRes = R.drawable.lunge, dayRes = R.string.day_1),
+            Exercise(nameRes = R.string.squat_name, descriptionRes = R.string.squat_description,
+                imageRes = R.drawable.squat, dayRes = R.string.day_2),
+            Exercise(nameRes = R.string.crunch_name, descriptionRes = R.string.crunch_description,
+                imageRes = R.drawable.crunch, dayRes = R.string.day_3),
+            Exercise(nameRes = R.string.push_ups_name, descriptionRes = R.string.push_ups_description,
+                imageRes = R.drawable.push_ups, dayRes = R.string.day_4),
+            Exercise(nameRes = R.string.alternating_dumbbell_curl_name, descriptionRes = R.string.alternating_dumbbell_curl_description,
+                imageRes = R.drawable.alternating_dumbbell_curl, dayRes = R.string.day_5),
+            Exercise(nameRes = R.string.barbell_bench_press_name, descriptionRes = R.string.barbell_bench_press_description,
+                imageRes = R.drawable.barbell_bench_press, dayRes = R.string.day_6),
+            Exercise(nameRes = R.string.barbell_curl_name, descriptionRes = R.string.barbell_curl_description,
+                imageRes = R.drawable.barbell_curl, dayRes = R.string.day_7),
+            Exercise(nameRes = R.string.cable_rope_pushdown_name, descriptionRes = R.string.cable_rope_pushdown_description,
+                imageRes = R.drawable.cable_rope_pushdown, dayRes = R.string.day_8),
+            Exercise(nameRes = R.string.close_grip_pulldown_name, descriptionRes = R.string.close_grip_pulldown_description,
+                imageRes = R.drawable.close_grip_pulldown, dayRes = R.string.day_9),
+            Exercise(nameRes = R.string.crunch_machine_name, descriptionRes = R.string.crunch_machine_description,
+                imageRes = R.drawable.crunch_machine, dayRes = R.string.day_10),
+            Exercise(nameRes = R.string.dumbbell_bench_press_name, descriptionRes = R.string.dumbbell_bench_press_description,
+                imageRes = R.drawable.dumbbell_bench_press, dayRes = R.string.day_11),
+            Exercise(nameRes = R.string.dumbbell_bent_over_row_name, descriptionRes = R.string.dumbbell_bent_over_row_description,
+                imageRes = R.drawable.dumbbell_bent_over_row_single_arm, dayRes = R.string.day_12),
+            Exercise(nameRes = R.string.dumbbell_front_raise_name, descriptionRes = R.string.dumbbell_front_raise_description,
+                imageRes = R.drawable.dumbbell_front_raise, dayRes = R.string.day_13),
+            Exercise(nameRes = R.string.dumbbell_lateral_raise_name, descriptionRes = R.string.dumbbell_lateral_raise_description,
+                imageRes = R.drawable.dumbbell_lateral_raise, dayRes = R.string.day_14),
+            Exercise(nameRes = R.string.dumbbell_overhead_triceps_extension_name, descriptionRes = R.string.dumbbell_overhead_triceps_extension_description,
+                imageRes = R.drawable.dumbbell_overhead_triceps_extension, dayRes = R.string.day_15),
+            Exercise(nameRes = R.string.dumbbell_shoulder_press_name, descriptionRes = R.string.dumbbell_shoulder_press_description,
+                imageRes = R.drawable.dumbbell_shoulder_press, dayRes = R.string.day_16),
+            Exercise(nameRes = R.string.ez_barbell_curl_name, descriptionRes = R.string.ez_barbell_curl_description,
+                imageRes = R.drawable.ez_barbell_curl, dayRes = R.string.day_17),
+            Exercise(nameRes = R.string.high_cable_rear_delt_fly_name, descriptionRes = R.string.high_cable_rear_delt_fly_description,
+                imageRes = R.drawable.high_cable_rear_delt_fly, dayRes = R.string.day_18),
+            Exercise(nameRes = R.string.incline_dumbbell_bench_press_name, descriptionRes = R.string.incline_dumbbell_bench_press_description,
+                imageRes = R.drawable.incline_dumbbell_bench_press, dayRes = R.string.day_19),
+            Exercise(nameRes = R.string.leg_extension_name, descriptionRes = R.string.leg_extension_description,
+                imageRes = R.drawable.leg_extension, dayRes = R.string.day_20),
+            Exercise(nameRes = R.string.leg_press_name, descriptionRes = R.string.leg_press_description,
+                imageRes = R.drawable.leg_press, dayRes = R.string.day_21),
+            Exercise(nameRes = R.string.lying_triceps_extension_name, descriptionRes = R.string.lying_triceps_extension_description,
+                imageRes = R.drawable.lying_triceps_extension, dayRes = R.string.day_22),
+            Exercise(nameRes = R.string.oblique_crunch_name, descriptionRes = R.string.oblique_crunch_description,
+                imageRes = R.drawable.oblique_crunch, dayRes = R.string.day_23),
+            Exercise(nameRes = R.string.rope_ab_pulldown_name, descriptionRes = R.string.rope_ab_pulldown_description,
+                imageRes = R.drawable.rope_ab_pulldown, dayRes = R.string.day_24),
+            Exercise(nameRes = R.string.rope_cable_curl_name, descriptionRes = R.string.rope_cable_curl_description,
+                imageRes = R.drawable.rope_cable_curl, dayRes = R.string.day_25),
+            Exercise(nameRes = R.string.seated_cable_row_name, descriptionRes = R.string.seated_cable_row_description,
+                imageRes = R.drawable.seated_cable_row, dayRes = R.string.day_26),
+            Exercise(nameRes = R.string.seated_calf_raise_name, descriptionRes = R.string.seated_calf_raise_description,
+                imageRes = R.drawable.seated_calf_raise, dayRes = R.string.day_27),
+            Exercise(nameRes = R.string.standing_calf_raise_name, descriptionRes = R.string.standing_calf_raise_description,
+                imageRes = R.drawable.standing_calf_raise, dayRes = R.string.day_28),
+            Exercise(nameRes = R.string.triceps_pressdown_name, descriptionRes = R.string.triceps_pressdown_description,
+                imageRes = R.drawable.triceps_pressdown, dayRes = R.string.day_29),
+            Exercise(nameRes = R.string.wide_grip_pulldown_name, descriptionRes = R.string.wide_grip_pulldown_description,
+                imageRes = R.drawable.wide_grip_pulldown, dayRes = R.string.day_30)
+
+        )
+    }
+}
